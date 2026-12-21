@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serigne Diagne, portfolio BTS SIO SISR</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#f5f8fb;--carte:#fff;--texte:#182433;--doux:#526175;--bleu:#1d4ed8;--nuit:#0f2547;--trait:#dbe4ee;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--fond:#0c1420;--carte:#131e2e;--texte:#e8eef6;--doux:#a6b4c6;--bleu:#7ea6ff;--nuit:#09111d;--trait:#253449}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fond);color:var(--texte);font:1rem/1.65 Sora,system-ui,sans-serif}
+a{color:var(--bleu)}
+aside{background:var(--nuit);color:#fff;padding:2rem}
+aside h1{font-size:2.1rem;line-height:1.15;margin:0 0 1rem}
+aside p{color:#c5d4ee}
+nav a{display:block;color:#fff;text-decoration:none;padding:.45rem 0;border-bottom:1px solid #ffffff22}
+nav a:hover,nav a:focus{color:#8fd0ff}
+main{padding:1.25rem;max-width:56rem}
+section{padding:1.5rem 0}
+h2{font-size:1.45rem;margin:0 0 1rem}
+img{max-width:100%;height:auto}
+h3{margin:0 0 .5rem;font-size:1.1rem}
+.carte{background:var(--carte);border:1px solid var(--trait);border-radius:12px;padding:1.4rem}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.doux{color:var(--doux)}
+.dora{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem}
+.dora li{border-top:4px solid var(--bleu);padding-top:.5rem}
+.dora strong{display:block}
+@media(min-width:56rem){
+ aside{position:fixed;top:0;bottom:0;width:19rem;overflow:auto}
+ main{margin-left:19rem;padding:2rem 3rem}
+}
+</style>
+</head>
+<body>
+<aside>
+  <h1>Serigne<br>Diagne</h1>
+  <p>Étudiant en 2ème année de BTS SIO, option SISR : solutions d’infrastructure, systèmes et réseaux.</p>
+  <nav>
+    <a href="#profil">Profil</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#veille">Veille</a>
+    <a href="#documents">Documents</a>
+  </nav>
+</aside>
+<main>
+<section id="profil">
+  <h2>Apprendre les réseaux en les montant</h2>
+  <p>Je développe mes compétences par des projets pratiques en laboratoire, des formations Cisco et une veille technologique.</p>
+</section>
+
+<section id="certifications">
+  <h2>Formations et badges Cisco</h2>
+  <div class="duo">
+    <div class="carte">
+      <a href="https://www.credly.com/badges/5a397363-bdc8-4229-9346-077847a88966/public_url"><img src="badge-reseau.png" alt="Badge Cisco Networking Basics, ouvrir sur Credly" width="160"></a>
+      <h3>Networking Basics</h3>
+      <p class="doux">Types de réseaux, adressage IP, transport et applications.</p>
+      <a href="https://www.credly.com/badges/5a397363-bdc8-4229-9346-077847a88966/public_url">Vérifier le badge sur Credly</a>
+    </div>
+    <div class="carte">
+      <a href="https://www.credly.com/badges/a35f2a1f-7a20-471c-a1be-e060f65cbcbb/public_url"><img src="badge-cyber.png" alt="Badge Cisco Introduction to Cybersecurity, ouvrir sur Credly" width="160"></a>
+      <h3>Introduction to Cybersecurity</h3>
+      <p class="doux">Menaces, vulnérabilités, détection et défense.</p>
+      <a href="https://www.credly.com/badges/a35f2a1f-7a20-471c-a1be-e060f65cbcbb/public_url">Vérifier le badge sur Credly</a>
+    </div>
+  </div>
+</section>
+
+<section id="realisations">
+  <h2>Réalisations</h2>
+  <div class="carte">
+    <h3>Virtualisation et service DHCP (projet de cours)</h3>
+    <p><strong>Objectif :</strong> automatiser la configuration IP d’un réseau local dans un environnement virtuel.</p>
+    <ul>
+      <li>Préparation des machines virtuelles sur un réseau isolé</li>
+      <li>Ajout du rôle Serveur DHCP sur Windows Server</li>
+      <li>Configuration de l’étendue et de ses options</li>
+      <li>Test avec un client et réservation d’adresse</li>
+    </ul>
+    <p>L’échange entre le client et le serveur :</p>
+    <ol class="dora">
+      <li><strong>Discover</strong>Le client cherche un serveur.</li>
+      <li><strong>Offer</strong>Le serveur propose une adresse.</li>
+      <li><strong>Request</strong>Le client la demande.</li>
+      <li><strong>Acknowledge</strong>Le serveur confirme le bail.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="veille">
+  <h2>Veille : ransomwares et sauvegardes</h2>
+  <p>La double extorsion consiste à chiffrer les données et à les voler. Une sauvegarde immuable (WORM) empêche de modifier ou de supprimer une copie pendant une durée définie, selon sa configuration.</p>
+  <p>Elle facilite la restauration, mais n’empêche pas le vol des données. Elle se complète par des tests de restauration, la limitation des droits et l’authentification multifacteur.</p>
+  <p>Source : <a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a></p>
+</section>
+
+<section id="documents">
+  <h2>Documents</h2>
+  <!-- Une fois le PDF ajouté au dépôt : <a href="cv.pdf">CV</a> -->
+  <div class="carte">
+    <p>Tableau de synthèse <span class="doux">(à ajouter)</span></p>
+    <p>Fiches de réalisation <span class="doux">(à ajouter)</span></p>
+    <p>CV <span class="doux">(à ajouter)</span></p>
+  </div>
+</section>
+</main>
+</body>
+</html>
